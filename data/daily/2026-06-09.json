@@ -1,0 +1,63 @@
+{
+  "date": "2026-06-09",
+  "generated_at": "2026-06-09T16:35:39",
+  "total_results": 3,
+  "summary": {
+    "topic": "chat bot",
+    "top_score": 703,
+    "top_source": "HackerNews",
+    "top_title": "Meta confirms 1000s of Instagram accounts were hacked by abusing its AI chatbot",
+    "suggestion_title": "Explorando Meta confirms 1000s of - Guía práctica y recursos (HackerNews trending)"
+  },
+  "results": [
+    {
+      "title": "Meta confirms 1000s of Instagram accounts were hacked by abusing its AI chatbot",
+      "url": "https://this.weekinsecurity.com/meta-confirms-thousands-of-instagram-accounts-were-hacked-by-abusing-its-ai-chatbot/",
+      "score": 703,
+      "source": "HackerNews",
+      "author": "speckx",
+      "comments": 264,
+      "published": "2026-06-06T18:35:27+00:00",
+      "tags": [],
+      "detail": "703 points",
+      "composite_score": 835.0,
+      "reason": "Muy popular (703 points). Alto engagement (264 comentarios)"
+    },
+    {
+      "title": "The 'Prompt' Is Not a Skill — And We Need to Stop Pretending",
+      "url": "https://dev.to/harsh2644/the-prompt-is-not-a-skill-and-we-need-to-stop-pretending-3m18",
+      "score": 27,
+      "source": "Dev.to",
+      "author": "Harsh ",
+      "comments": 31,
+      "published": "2026-06-09T10:50:45+00:00",
+      "tags": [
+        "ai",
+        "career",
+        "programming",
+        "discuss"
+      ],
+      "detail": "27 reactions | 6 min read",
+      "composite_score": 42.5,
+      "reason": "Tendencia (27 reactions). Buena discusión (31 comentarios)"
+    },
+    {
+      "title": "Antigravity Managed Agents Tutorial: Ship Production AI Agents",
+      "url": "https://dev.to/googleai/antigravity-managed-agents-tutorial-ship-production-ai-agents-21c0",
+      "score": 5,
+      "source": "Dev.to",
+      "author": "Romin Irani",
+      "comments": 0,
+      "published": "2026-06-09T12:16:25+00:00",
+      "tags": [
+        "agentsasanapi",
+        "managedagent",
+        "gemini",
+        "managedagentsapi"
+      ],
+      "detail": "5 reactions | 41 min read",
+      "composite_score": 5.0,
+      "reason": "Tendencia (5 reactions)"
+    }
+  ]
+}
